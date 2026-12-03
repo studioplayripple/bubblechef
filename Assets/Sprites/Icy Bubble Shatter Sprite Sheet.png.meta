@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: 98261a3010289164d85329f8eef3009e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5169688566157392700
+    second: Icy Bubble Shatter Sprite Sheet_0
+  - first:
+      213: 6604469778691985158
+    second: Icy Bubble Shatter Sprite Sheet_1
+  - first:
+      213: -6050396850119534734
+    second: Icy Bubble Shatter Sprite Sheet_2
+  - first:
+      213: -1184556555498107487
+    second: Icy Bubble Shatter Sprite Sheet_3
+  - first:
+      213: -7273478601350749998
+    second: Icy Bubble Shatter Sprite Sheet_4
+  - first:
+      213: -7422736415425450967
+    second: Icy Bubble Shatter Sprite Sheet_5
+  - first:
+      213: -1523770812537849314
+    second: Icy Bubble Shatter Sprite Sheet_6
+  - first:
+      213: 9004679752763899985
+    second: Icy Bubble Shatter Sprite Sheet_7
+  - first:
+      213: -4986076817843801853
+    second: Icy Bubble Shatter Sprite Sheet_8
+  - first:
+      213: -3032867019490216240
+    second: Icy Bubble Shatter Sprite Sheet_9
+  - first:
+      213: 3694878739952960796
+    second: Icy Bubble Shatter Sprite Sheet_10
+  - first:
+      213: -7508985259389957757
+    second: Icy Bubble Shatter Sprite Sheet_11
+  - first:
+      213: 3932183539365397627
+    second: Icy Bubble Shatter Sprite Sheet_12
+  - first:
+      213: 8557409717237703618
+    second: Icy Bubble Shatter Sprite Sheet_13
+  - first:
+      213: 7419414087217128381
+    second: Icy Bubble Shatter Sprite Sheet_14
+  - first:
+      213: -612607463868326078
+    second: Icy Bubble Shatter Sprite Sheet_15
+  - first:
+      213: 3981142032409858869
+    second: Icy Bubble Shatter Sprite Sheet_16
+  - first:
+      213: 83827768079018386
+    second: Icy Bubble Shatter Sprite Sheet_17
+  - first:
+      213: 2635317650814488178
+    second: Icy Bubble Shatter Sprite Sheet_18
+  - first:
+      213: -5861844188476906972
+    second: Icy Bubble Shatter Sprite Sheet_19
+  - first:
+      213: 5614035924792111239
+    second: Icy Bubble Shatter Sprite Sheet_20
+  - first:
+      213: -2593638526561894623
+    second: Icy Bubble Shatter Sprite Sheet_21
+  - first:
+      213: -5688976258717848056
+    second: Icy Bubble Shatter Sprite Sheet_22
+  - first:
+      213: 549857227116601837
+    second: Icy Bubble Shatter Sprite Sheet_23
+  - first:
+      213: 8896187488634276585
+    second: Icy Bubble Shatter Sprite Sheet_24
+  - first:
+      213: -2829681447123526579
+    second: Icy Bubble Shatter Sprite Sheet_25
+  - first:
+      213: 8239099821784162600
+    second: Icy Bubble Shatter Sprite Sheet_26
+  - first:
+      213: 811881450101105906
+    second: Icy Bubble Shatter Sprite Sheet_27
+  - first:
+      213: 7853552046442145282
+    second: Icy Bubble Shatter Sprite Sheet_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lv 1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 179
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c44ac6a3a39148b0800000000000000
+      internalID: -5169688566157392700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv 3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 2
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f0db0954ac7ab50800000000000000
+      internalID: 6604469778691985158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv 2
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 180
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2779b760f1ca80ca0800000000000000
+      internalID: -6050396850119534734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b30ee1ce660c3ec4ea53e53e1fb396b6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Icy Bubble Shatter Sprite Sheet_0: 556375344
+      Icy Bubble Shatter Sprite Sheet_1: 744019627
+      Icy Bubble Shatter Sprite Sheet_2: 912939145
+      Icy Bubble Shatter Sprite Sheet_3: -1184556555498107487
+      Icy Bubble Shatter Sprite Sheet_4: -7273478601350749998
+      Icy Bubble Shatter Sprite Sheet_5: -7422736415425450967
+      Icy Bubble Shatter Sprite Sheet_6: -779639448
+      lv 1: -5169688566157392700
+      lv 2: -6050396850119534734
+      lv 3: 6604469778691985158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

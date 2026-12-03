@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 839232453d2bfe84da09bfffcde8429a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1213237711177194802
+    second: Win and Lose UI Sheet_0
+  - first:
+      213: -4483270141587119394
+    second: Win and Lose UI Sheet_1
+  - first:
+      213: -1378753875268649950
+    second: Win and Lose UI Sheet_2
+  - first:
+      213: 814789524404986300
+    second: Win and Lose UI Sheet_3
+  - first:
+      213: 8808976090973795999
+    second: Win and Lose UI Sheet_4
+  - first:
+      213: 1235102536624296159
+    second: Win and Lose UI Sheet_5
+  - first:
+      213: -2751268105566892065
+    second: Win and Lose UI Sheet_6
+  - first:
+      213: 8233721852902347455
+    second: Win and Lose UI Sheet_7
+  - first:
+      213: -834347579332751134
+    second: Win and Lose UI Sheet_8
+  - first:
+      213: -6456288020948254798
+    second: Win and Lose UI Sheet_9
+  - first:
+      213: -7381771014345731984
+    second: Win and Lose UI Sheet_10
+  - first:
+      213: -6904086797760785651
+    second: Win and Lose UI Sheet_11
+  - first:
+      213: -6258114515444035279
+    second: Win and Lose UI Sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 155
+        width: 362
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2ec2dcab6b92fe0800000000000000
+      internalID: -1213237711177194802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 155
+        width: 341
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2a5924f8938c1c0800000000000000
+      internalID: -4483270141587119394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 462
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c3be7c7aeaddce0800000000000000
+      internalID: -1378753875268649950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 43
+        width: 87
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb16ed861c6be4b00800000000000000
+      internalID: 814789524404986300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 43
+        width: 174
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96f6613515cf3a70800000000000000
+      internalID: 8808976090973795999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 36
+        width: 215
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0dca49637f32110800000000000000
+      internalID: 1235102536624296159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 37
+        width: 193
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfc2dd1c3881d9d0800000000000000
+      internalID: -2751268105566892065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 72
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb29d9da66e044270800000000000000
+      internalID: 8233721852902347455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 78
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e01aa21c4dcb64f0800000000000000
+      internalID: -834347579332751134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 77
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bff4c77048a666a0800000000000000
+      internalID: -6456288020948254798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 15
+        width: 84
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070d5ac6f5eae8990800000000000000
+      internalID: -7381771014345731984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 76
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03110903a1cf20a0800000000000000
+      internalID: -6904086797760785651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Win and Lose UI Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 27
+        width: 54
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1311e3f4106b629a0800000000000000
+      internalID: -6258114515444035279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Win and Lose UI Sheet_0: -1213237711177194802
+      Win and Lose UI Sheet_1: -4483270141587119394
+      Win and Lose UI Sheet_10: -7381771014345731984
+      Win and Lose UI Sheet_11: -6904086797760785651
+      Win and Lose UI Sheet_12: -6258114515444035279
+      Win and Lose UI Sheet_2: -1378753875268649950
+      Win and Lose UI Sheet_3: 814789524404986300
+      Win and Lose UI Sheet_4: 8808976090973795999
+      Win and Lose UI Sheet_5: 1235102536624296159
+      Win and Lose UI Sheet_6: -2751268105566892065
+      Win and Lose UI Sheet_7: 8233721852902347455
+      Win and Lose UI Sheet_8: -834347579332751134
+      Win and Lose UI Sheet_9: -6456288020948254798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

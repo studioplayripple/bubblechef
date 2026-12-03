@@ -1,0 +1,934 @@
+fileFormatVersion: 2
+guid: 8576fd3d6fd0f6c4783dd1b81c14dffe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4892756036978677876
+    second: Colorful Cooking Ingredient Icon Sheet_0
+  - first:
+      213: -7767795845224196413
+    second: Colorful Cooking Ingredient Icon Sheet_1
+  - first:
+      213: -8562860747774379842
+    second: Colorful Cooking Ingredient Icon Sheet_2
+  - first:
+      213: 7583420511967517144
+    second: Colorful Cooking Ingredient Icon Sheet_3
+  - first:
+      213: 3820683568183333200
+    second: Colorful Cooking Ingredient Icon Sheet_4
+  - first:
+      213: 8369557657322824866
+    second: Colorful Cooking Ingredient Icon Sheet_5
+  - first:
+      213: -2214076976258972858
+    second: Colorful Cooking Ingredient Icon Sheet_6
+  - first:
+      213: -2428121200957611054
+    second: Colorful Cooking Ingredient Icon Sheet_7
+  - first:
+      213: 3126330693176280553
+    second: Colorful Cooking Ingredient Icon Sheet_8
+  - first:
+      213: -7585482214174218647
+    second: Colorful Cooking Ingredient Icon Sheet_9
+  - first:
+      213: 4060198797318178157
+    second: Colorful Cooking Ingredient Icon Sheet_10
+  - first:
+      213: -3894088520302840084
+    second: Colorful Cooking Ingredient Icon Sheet_11
+  - first:
+      213: 171710257980921900
+    second: Colorful Cooking Ingredient Icon Sheet_12
+  - first:
+      213: 2752885540510243473
+    second: Colorful Cooking Ingredient Icon Sheet_13
+  - first:
+      213: -7774990287974243205
+    second: Colorful Cooking Ingredient Icon Sheet_14
+  - first:
+      213: -3261583565393015987
+    second: Colorful Cooking Ingredient Icon Sheet_15
+  - first:
+      213: -5122699587141303541
+    second: Colorful Cooking Ingredient Icon Sheet_16
+  - first:
+      213: -8758058651845515367
+    second: Colorful Cooking Ingredient Icon Sheet_17
+  - first:
+      213: 5758014305027185772
+    second: Colorful Cooking Ingredient Icon Sheet_18
+  - first:
+      213: 5806436042201654329
+    second: Colorful Cooking Ingredient Icon Sheet_19
+  - first:
+      213: 2480765171814913580
+    second: Colorful Cooking Ingredient Icon Sheet_20
+  - first:
+      213: 4663368161730087315
+    second: Colorful Cooking Ingredient Icon Sheet_21
+  - first:
+      213: 1493290201502182102
+    second: Colorful Cooking Ingredient Icon Sheet_22
+  - first:
+      213: 2788798620112918496
+    second: Colorful Cooking Ingredient Icon Sheet_23
+  - first:
+      213: 4735769170004238085
+    second: Colorful Cooking Ingredient Icon Sheet_24
+  - first:
+      213: 8223970105517683093
+    second: Colorful Cooking Ingredient Icon Sheet_25
+  - first:
+      213: -2789777578445146558
+    second: Colorful Cooking Ingredient Icon Sheet_26
+  - first:
+      213: -4918135753465885178
+    second: Colorful Cooking Ingredient Icon Sheet_27
+  - first:
+      213: -7695870587349322047
+    second: Colorful Cooking Ingredient Icon Sheet_28
+  - first:
+      213: -582260003634607259
+    second: Colorful Cooking Ingredient Icon Sheet_29
+  - first:
+      213: -8422729010271080420
+    second: Colorful Cooking Ingredient Icon Sheet_30
+  - first:
+      213: 5331403349826561205
+    second: Colorful Cooking Ingredient Icon Sheet_31
+  - first:
+      213: -3289206166154548891
+    second: Colorful Cooking Ingredient Icon Sheet_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flour
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 308
+        width: 97
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87ec3bae40791cb0800000000000000
+      internalID: -4892756036978677876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: egg
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 318
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c618a595de333490800000000000000
+      internalID: -7767795845224196413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: milk
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 307
+        width: 79
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8b5c3948b9a2980800000000000000
+      internalID: -8562860747774379842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suger
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 314
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d91c36e6c8bd3960800000000000000
+      internalID: 7583420511967517144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheese
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 320
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0515db0667bc50530800000000000000
+      internalID: 3820683568183333200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tomato
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 313
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4a0e37854a62470800000000000000
+      internalID: 8369557657322824866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potato
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 315
+        width: 80
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64386b488b40641e0800000000000000
+      internalID: -2214076976258972858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rice
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 237
+        width: 89
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3a359e1a49d4ed0800000000000000
+      internalID: -2428121200957611054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pasta
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 239
+        width: 81
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54c219335f26b20800000000000000
+      internalID: 3126330693176280553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bread
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 240
+        width: 88
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9662a16ad14fab690800000000000000
+      internalID: -7585482214174218647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bun
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 245
+        width: 71
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d654e975b49b85830800000000000000
+      internalID: 4060198797318178157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lettuce
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 234
+        width: 90
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce63c6f5f1b65f9c0800000000000000
+      internalID: -3894088520302840084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meat
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 243
+        width: 82
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c285e33e199026200800000000000000
+      internalID: 171710257980921900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 171
+        width: 95
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a1c6d40d6343620800000000000000
+      internalID: 2752885540510243473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beans
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 171
+        width: 77
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74ee29d68fa91490800000000000000
+      internalID: -7774990287974243205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: butter
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 168
+        width: 85
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b4f7327078cb2d0800000000000000
+      internalID: -3261583565393015987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cream
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 162
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b030761edd388e8b0800000000000000
+      internalID: -5122699587141303541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: onion
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 157
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c53cec08398ef40800000000000000
+      internalID: 5758014305027185772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oil
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 157
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934647a01da949050800000000000000
+      internalID: 5806436042201654329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salt
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 84
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c265035b7c27d6220800000000000000
+      internalID: 2480765171814913580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sause
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 94
+        width: 81
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399c9c0b2ac97b040800000000000000
+      internalID: 4663368161730087315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dough
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 94
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6daeb17c68b39b410800000000000000
+      internalID: 1493290201502182102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sausage
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 95
+        width: 76
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f595c08f4d8b140800000000000000
+      internalID: 4735769170004238085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: seaweed
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 85
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59130de0d39612270800000000000000
+      internalID: 8223970105517683093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vegies
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 83
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2467d62c218b849d0800000000000000
+      internalID: -2789777578445146558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mustard
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 4
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6baaba976c23590800000000000000
+      internalID: -7695870587349322047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cucumber
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 237
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b01749c956be7f0800000000000000
+      internalID: -582260003634607259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chocolate
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 166
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2690fdeaea712bd4da498911aafef5d2
+      internalID: -8758058651845515367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tortilla
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 95
+        width: 81
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0975dcd3918400f4d823e2c20c561957
+      internalID: 2788798620112918496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ketchup
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03abd55693cec742a4602b6fc4c0ecc
+      internalID: -4918135753465885178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 85625d8a13fd5f24dafd67c1ac024a56
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      beans: -7774990287974243205
+      bread: -7585482214174218647
+      bun: 4060198797318178157
+      butter: -3261583565393015987
+      cheese: 3820683568183333200
+      chocolate: -8758058651845515367
+      cream: -5122699587141303541
+      cucumber: -582260003634607259
+      dough: 1493290201502182102
+      egg: -7767795845224196413
+      fish: 2752885540510243473
+      flour: -4892756036978677876
+      ketchup: -4918135753465885178
+      lettuce: -3894088520302840084
+      meat: 171710257980921900
+      milk: -8562860747774379842
+      mustard: -7695870587349322047
+      oil: 5806436042201654329
+      onion: 5758014305027185772
+      pasta: 3126330693176280553
+      potato: -2214076976258972858
+      rice: -2428121200957611054
+      salt: 2480765171814913580
+      sausage: 4735769170004238085
+      sause: 4663368161730087315
+      seaweed: 8223970105517683093
+      suger: 7583420511967517144
+      tomato: 8369557657322824866
+      tortilla: 2788798620112918496
+      vegies: -2789777578445146558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

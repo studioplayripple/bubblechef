@@ -1,0 +1,364 @@
+fileFormatVersion: 2
+guid: 2a18dc14acfc03d4680a213f7659c316
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7234823704526335430
+    second: Power-Up Trio Icons_0
+  - first:
+      213: 7850838009498672422
+    second: Power-Up Trio Icons_1
+  - first:
+      213: -6193390594695805278
+    second: Power-Up Trio Icons_2
+  - first:
+      213: 1153540811695053639
+    second: Power-Up Trio Icons_3
+  - first:
+      213: -9072270455009161225
+    second: Power-Up Trio Icons_4
+  - first:
+      213: 7391491572244636343
+    second: Power-Up Trio Icons_5
+  - first:
+      213: -7198528673184422487
+    second: Power-Up Trio Icons_6
+  - first:
+      213: 4672383593800906187
+    second: Power-Up Trio Icons_7
+  - first:
+      213: -6098563510187182067
+    second: Power-Up Trio Icons_8
+  - first:
+      213: -1492423519084512666
+    second: Power-Up Trio Icons_9
+  - first:
+      213: 3763609578284671865
+    second: Power-Up Trio Icons_10
+  - first:
+      213: -6421446260645483697
+    second: Power-Up Trio Icons_11
+  - first:
+      213: -6074141964896749342
+    second: Power-Up Trio Icons_12
+  - first:
+      213: 5581281798458449150
+    second: Power-Up Trio Icons_13
+  - first:
+      213: 7312201091868134872
+    second: Power-Up Trio Icons_14
+  - first:
+      213: 5705246885513174984
+    second: Power-Up Trio Icons_15
+  - first:
+      213: 3258555624165193635
+    second: Power-Up Trio Icons_16
+  - first:
+      213: 448504624233432433
+    second: Power-Up Trio Icons_17
+  - first:
+      213: 1917248721397750299
+    second: Power-Up Trio Icons_18
+  - first:
+      213: -5915140962513381969
+    second: Power-Up Trio Icons_19
+  - first:
+      213: -6469035320926059095
+    second: Power-Up Trio Icons_20
+  - first:
+      213: 4244202462181889881
+    second: Power-Up Trio Icons_21
+  - first:
+      213: -2074858286743300273
+    second: Power-Up Trio Icons_22
+  - first:
+      213: -2168050272918082655
+    second: Power-Up Trio Icons_23
+  - first:
+      213: -2107168283501563417
+    second: Power-Up Trio Icons_24
+  - first:
+      213: 4817179350407515239
+    second: Power-Up Trio Icons_25
+  - first:
+      213: 7236465545968311336
+    second: Power-Up Trio Icons_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scissor icon
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 186
+        width: 165
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd2ed8d3d1476460800000000000000
+      internalID: 7234823704526335430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magnet icon
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 201
+        width: 151
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d9d49f297c3fc60800000000000000
+      internalID: 7850838009498672422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hammer icon
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 189
+        width: 165
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a649ef6118ac0aa0800000000000000
+      internalID: -6193390594695805278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scissor ability
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 5
+        width: 165
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bdffaa143320010800000000000000
+      internalID: 1153540811695053639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magnet ability
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 3
+        width: 165
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff48ee8612d81280800000000000000
+      internalID: -9072270455009161225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hammer ability
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 5
+        width: 165
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b26fe35c6ad39660800000000000000
+      internalID: 7391491572244636343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 227d66039b8c55d4d8251e4cf59df0d8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":165.0,"y":165.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Hammer ability: 7391491572244636343
+      Magnet ability: -9072270455009161225
+      Magnet icon: 7850838009498672422
+      Scissor ability: 1153540811695053639
+      Scissor icon: 7234823704526335430
+      hammer icon: -6193390594695805278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
