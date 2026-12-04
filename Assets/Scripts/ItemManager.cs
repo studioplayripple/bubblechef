@@ -1,7 +1,6 @@
 using UnityEngine;
 using System;
 using System.Collections.Generic;
-using Mono.Cecil.Cil;
 
 [Serializable]
 public enum AbilityType
@@ -96,6 +95,8 @@ public class ItemManager : MonoBehaviour
 
     public static readonly string FirstplayPref = "FirstplayPref";
     public static readonly string LevelIntPref = "LevelIntPref";
+    public static readonly string TutorialPref = "TutorialPref";
+
     public static readonly string PlayerXpPref = "PlayerXpPref";
     public static readonly string ScissorAbilityPref = "ScissorAbilityPref";
     public static readonly string MagnetAbilityPref = "MagnetAbilityPref";

@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using UnityEngine;
 
 [Serializable]
@@ -71,11 +72,17 @@ public class SpawnManager : MonoBehaviour
 
     private int scoreValue = 15;
     private int levelNum, totalScore, scoreMultiplier, playerXP;
+    int tutorialNum;
 
     private void Start()
     {
         itemManager = ItemManager.Instance;
         uiManager = UIManager.Instance;
+
+        //PlayerPrefs.SetInt(ItemManager.LevelIntPref, 0);
+        //PlayerPrefs.SetInt(ItemManager.FirstplayPref, 0);
+        tutorialNum = PlayerPrefs.GetInt(ItemManager.TutorialPref, 0);
+
 
         int scissor = PlayerPrefs.GetInt(ItemManager.ScissorAbilityPref);
         int magnet = PlayerPrefs.GetInt(ItemManager.MagnetAbilityPref);
@@ -87,9 +94,10 @@ public class SpawnManager : MonoBehaviour
         if(firatplay == 0)
         {
             levelNum = 0;
-            scissor = 3;
-            magnet = 2;
-            hammer = 2;
+            playerXP = 0;
+            scissor = 2;
+            magnet = 1;
+            hammer = 1;
             PlayerPrefs.SetInt(ItemManager.ScissorAbilityPref, scissor);
             PlayerPrefs.SetInt(ItemManager.MagnetAbilityPref, magnet);
             PlayerPrefs.SetInt(ItemManager.HammerAbilityPref, hammer);
@@ -107,6 +115,8 @@ public class SpawnManager : MonoBehaviour
 
         totalScore = 0;
         SpawnTargetItem();
+        Invoke(nameof(CheckForAnyMatch), 1f);
+        Invoke(nameof(ShowTutorial), 1.5f);
         ResetActivityTimer();
     }
     private void Update()
@@ -120,6 +130,7 @@ public class SpawnManager : MonoBehaviour
             else
             {
                 isTimerActive = false;
+                ShowTutorial();
                 ShowHint();
             }
         }
@@ -177,6 +188,7 @@ public class SpawnManager : MonoBehaviour
                 {
                     rand = 1;
                 }
+                List<Ingredients> curIngre = new List<Ingredients>();
                 while (true)
                 {
                     if (maxitter > 0)
@@ -186,6 +198,7 @@ public class SpawnManager : MonoBehaviour
                         Vector2 pos = holder.anchoredPosition;
                         sp.SetUp(targetClass.targetData[i].category, pos, this, AbilityType.None);
                         spawnedItems.Add(sp);
+                        curIngre.Clear();
                         for (int k = 0; k < rand; k++)
                         {
                             int ran = UnityEngine.Random.Range(0, spitems.Count);
@@ -193,7 +206,7 @@ public class SpawnManager : MonoBehaviour
                             int max = 50;
                             while (max > 0)
                             {
-                                if (!sp.HasIngreedient(itetm.itemIngredient))
+                                if (!curIngre.Contains(itetm.itemIngredient))
                                 {
                                     break;
                                 }
@@ -204,6 +217,7 @@ public class SpawnManager : MonoBehaviour
                                     itetm = spitems[ran];
                                 }
                             }
+                            curIngre.Add(itetm.itemIngredient);
                             sp.SetupChildItems(itetm);
                             spitems.RemoveAt(ran);
                             maxitter--;
@@ -455,7 +469,7 @@ public class SpawnManager : MonoBehaviour
                             code = 2;
                         }
                         else if (originItem.CurrentAbility == AbilityType.Hammer &&
-                            (targetitem.SecondaryCatagory == ItemCategory.Freeze || targetitem.SecondaryCatagory == ItemCategory.Locked))
+                            (targetitem.SecondaryCatagory == ItemCategory.Freeze || targetitem.SecondaryCatagory == ItemCategory.Locked || index >= 2))
                         {
                             code = 3;
                         }
@@ -465,6 +479,15 @@ public class SpawnManager : MonoBehaviour
         }
         if (code >= 0)
         {
+            if (tutorialNum < 3)
+            {
+                DisableTutorial();
+                tutorialNum++;
+            }
+            else
+            {
+                TutorialManager.Instance.StopTutorial();
+            }
             StartCoroutine(MoveObject(targetitem.transform.position, () =>
             {
                 OnMovementComplete(targetitem, code, index);
@@ -540,9 +563,9 @@ public class SpawnManager : MonoBehaviour
             if(sp)
                 sp.SetupChildItems(item);
             targetitem.RemoveChildItems(index);
-            if(targetitem.SecondaryCatagory != ItemCategory.None)
+            if(isMagnet && targetitem.SecondaryCatagory != ItemCategory.None)
             {
-                targetitem.MatchDamage(-1);
+                targetitem.MatchDamage(1);
             }
         }
     }
@@ -649,6 +672,16 @@ public class SpawnManager : MonoBehaviour
             {
                 //locked
             }
+            else
+            {
+                int index = target.CurrentIngredients().Count;
+                int val = index - 1;
+                for (int i = 0; i < val; i++)
+                {
+                    index -= i;
+                    ScissorAbility(target, index, 1);
+                }
+            }
         }
     }
 
@@ -754,6 +787,37 @@ public class SpawnManager : MonoBehaviour
                 itemManager.CurrentGameStatus = GameStatus.Running;
             }
         }
+
+
+        
+
+    }
+    private void ShowTutorial()
+    {
+        if (tutorialNum < 3)
+        {
+            if (hintOneItem != null && hintTwoItem != null)
+            {
+                int count4 = hintOneItem.CurrentIngredients().Count;
+                int count5 = hintTwoItem.CurrentIngredients().Count;
+                Vector2 pos4 = hintOneItem.transform.position;
+                Vector2 pos5 = hintTwoItem.transform.position;
+                if (count5 < count4)
+                {
+                    pos4 = hintTwoItem.transform.position;
+                    pos5 = hintOneItem.transform.position;
+                }
+                TutorialManager.Instance.TutorialTrans(pos4, pos5);
+            }
+            else
+            {
+                TutorialManager.Instance.DisableTutoriaal();
+            }
+        }
+    }
+    private void DisableTutorial()
+    {
+        TutorialManager.Instance.DisableTutoriaal();
     }
     private IEnumerator AbilityAddCO(float time)
     {
@@ -788,6 +852,10 @@ public class SpawnManager : MonoBehaviour
 
     private void GameWinAbilityEffect()
     {
+        if (tutorialNum < 5)
+        {
+            TutorialManager.Instance.StopTutorial();
+        }
         uiManager.GameOver(gameStatus, totalScore);
     }
 

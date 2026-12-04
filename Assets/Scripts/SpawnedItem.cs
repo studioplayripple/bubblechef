@@ -13,6 +13,7 @@ public class SpawnedItem : MonoBehaviour
     [SerializeField] private GameObject particleEfect;
     [SerializeField] private Animator animator;
     [SerializeField] private Image freezeSprite;
+    [SerializeField] private Text freezeHitText;
     [SerializeField] private ParticleSystem frozeHitEfect;
     [SerializeField] private AudioSource freezeHit;
 
@@ -258,6 +259,7 @@ public class SpawnedItem : MonoBehaviour
             curerntHitCount -= num;
             if(num > 0)
                 freezeHit.Play();
+            freezeHitText.text = $"{curerntHitCount}";
         }
         else
         {

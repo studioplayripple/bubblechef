@@ -14,24 +14,28 @@ public class FollowCursor : MonoBehaviour
         Vector2 cursorWorldPos = Camera.main.ScreenToWorldPoint(mousePos);
 
         // Set the position of the GameObject to follow the cursor
-        transform.position = new Vector2(cursorWorldPos.x, cursorWorldPos.y);
+        Move(new Vector2(cursorWorldPos.x, cursorWorldPos.y));
 
         if (Input.GetMouseButtonDown(0))
         {
             ispressed = true;
-            RotateIcon();
+            RotateIcon(ispressed);
         }
         else if (Input.GetMouseButtonUp(0))
         {
             ispressed = false;
-            RotateIcon();
+            RotateIcon(ispressed);
         }
     }
 
-
-    private void RotateIcon()
+    private void Move(Vector2 pos)
     {
-        if (ispressed)
+        transform.position = pos;
+    }
+
+    private void RotateIcon(bool status)
+    {
+        if (status)
         {
             iconTrans.rotation = Quaternion.Euler(0, 0, 25);
         }
