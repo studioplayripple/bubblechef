@@ -119,7 +119,13 @@ public class ItemManager : MonoBehaviour
         TargetData[] targetData = new TargetData[targetcount];
         for (int i = 0; i < targetcount; i++)
         {
-            targetData[i] = TargetClassDatas[level].targetData[i];
+            TargetData dt = new TargetData()
+            {
+                category = TargetClassDatas[level].targetData[i].category,
+                product = TargetClassDatas[level].targetData[i].product,
+                targetCount = TargetClassDatas[level].targetData[i].targetCount
+            };
+            targetData[i] = dt;
         }
         int targetcount1 = TargetClassDatas[level].secondTargetData.Length;
         SecondaryTargetData[] secondTargetData = new SecondaryTargetData[targetcount1];

@@ -79,9 +79,7 @@ public class SpawnManager : MonoBehaviour
         itemManager = ItemManager.Instance;
         uiManager = UIManager.Instance;
 
-        //PlayerPrefs.SetInt(ItemManager.LevelIntPref, 0);
         //PlayerPrefs.SetInt(ItemManager.FirstplayPref, 0);
-        tutorialNum = PlayerPrefs.GetInt(ItemManager.TutorialPref, 0);
 
 
         int scissor = PlayerPrefs.GetInt(ItemManager.ScissorAbilityPref);
@@ -89,10 +87,12 @@ public class SpawnManager : MonoBehaviour
         int hammer = PlayerPrefs.GetInt(ItemManager.HammerAbilityPref);
         levelNum = PlayerPrefs.GetInt(ItemManager.LevelIntPref);
         playerXP = PlayerPrefs.GetInt(ItemManager.PlayerXpPref);
+        tutorialNum = PlayerPrefs.GetInt(ItemManager.TutorialPref, 0);
 
         int firatplay = PlayerPrefs.GetInt(ItemManager.FirstplayPref);
         if(firatplay == 0)
         {
+            tutorialNum = 0;
             levelNum = 0;
             playerXP = 0;
             scissor = 2;
@@ -101,6 +101,9 @@ public class SpawnManager : MonoBehaviour
             PlayerPrefs.SetInt(ItemManager.ScissorAbilityPref, scissor);
             PlayerPrefs.SetInt(ItemManager.MagnetAbilityPref, magnet);
             PlayerPrefs.SetInt(ItemManager.HammerAbilityPref, hammer);
+            PlayerPrefs.SetInt(ItemManager.LevelIntPref, levelNum);
+            PlayerPrefs.SetInt(ItemManager.PlayerXpPref, playerXP);
+            PlayerPrefs.SetInt(ItemManager.TutorialPref, tutorialNum);
             PlayerPrefs.SetInt(ItemManager.FirstplayPref, 10);
         }
 
@@ -217,12 +220,15 @@ public class SpawnManager : MonoBehaviour
                                     itetm = spitems[ran];
                                 }
                             }
-                            curIngre.Add(itetm.itemIngredient);
-                            sp.SetupChildItems(itetm);
-                            spitems.RemoveAt(ran);
+                            if (!curIngre.Contains(itetm.itemIngredient))
+                            {
+                                curIngre.Add(itetm.itemIngredient);
+                                sp.SetupChildItems(itetm);
+                                spitems.RemoveAt(ran);
+                            }
                             maxitter--;
                         }
-                        if (spitems.Count >= 2 && required.Count > 2)
+                        if (spitems.Count > 2 && required.Count > 2)
                         {
                             rand = GetPercentageRandom(maxRand, spitems.Count);
                         }
@@ -531,7 +537,7 @@ public class SpawnManager : MonoBehaviour
             };
             uiManager.InstaTargetEffect(pos, matchIndex);
             TakeFreezeHit(spawnedItem.transform.position);
-            yield return new WaitForSeconds(1.5f);
+            yield return new WaitForSeconds(1f);
             targetClass.targetData[matchIndex].targetCount--;
             uiManager.UpdateTargetCount(matchIndex, targetClass.targetData[matchIndex].targetCount);
         }
@@ -539,8 +545,8 @@ public class SpawnManager : MonoBehaviour
         {
             scoreMultiplier = 0;
         }
-        totalScore += (scoreValue + (scoreValue * scoreMultiplier));
         CheckForAnyMatch();
+        totalScore += (scoreValue + (scoreValue * scoreMultiplier));
     }
 
 
@@ -763,7 +769,7 @@ public class SpawnManager : MonoBehaviour
         }
         if (isgamewin)
         {
-            float time = 0.5f;
+            float time = 1f;
             gameStatus = 1;
             if (count > 0)
             {
@@ -779,7 +785,7 @@ public class SpawnManager : MonoBehaviour
             if(!ismatch)
             {
                 gameStatus = 0;
-                GameOverObjDes();
+                Invoke(nameof(GameOverObjDes), 0.5f);
                 Invoke(nameof(GameWinAbilityEffect), 1.5f);
             }
             else
