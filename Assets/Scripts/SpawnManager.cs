@@ -3,7 +3,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using System.Reflection;
 using UnityEngine;
 
 [Serializable]
@@ -64,7 +63,7 @@ public class SpawnManager : MonoBehaviour
     private SpawnedItem originItem;
     private UIManager uiManager;
     private SpawnedItem hintOneItem, hintTwoItem;
-    private float inactiveTimeLimit = 5f;
+    private float inactiveTimeLimit;
     private float lastActivityTime;
     private bool isTimerActive;
 
@@ -72,7 +71,8 @@ public class SpawnManager : MonoBehaviour
 
     private int scoreValue = 15;
     private int levelNum, totalScore, scoreMultiplier, playerXP;
-    int tutorialNum;
+    int tutorialNum, abilityTuteNum;
+    private bool isAbilityTuteActive;
 
     private void Start()
     {
@@ -80,37 +80,46 @@ public class SpawnManager : MonoBehaviour
         uiManager = UIManager.Instance;
 
         //PlayerPrefs.SetInt(ItemManager.FirstplayPref, 0);
+        //PlayerPrefs.SetInt(ItemManager.LevelIntPref, 12);
 
 
         int scissor = PlayerPrefs.GetInt(ItemManager.ScissorAbilityPref);
+        int wand = PlayerPrefs.GetInt(ItemManager.WandAbilityPref);
         int magnet = PlayerPrefs.GetInt(ItemManager.MagnetAbilityPref);
         int hammer = PlayerPrefs.GetInt(ItemManager.HammerAbilityPref);
         levelNum = PlayerPrefs.GetInt(ItemManager.LevelIntPref);
         playerXP = PlayerPrefs.GetInt(ItemManager.PlayerXpPref);
         tutorialNum = PlayerPrefs.GetInt(ItemManager.TutorialPref, 0);
-
+        abilityTuteNum = PlayerPrefs.GetInt(ItemManager.AbilityTutorialPref, 0);
+        isAbilityTuteActive = false;
+        inactiveTimeLimit = 5f;
         int firatplay = PlayerPrefs.GetInt(ItemManager.FirstplayPref);
         if(firatplay == 0)
         {
+            inactiveTimeLimit = 2f;
             tutorialNum = 0;
+            abilityTuteNum = -1;
             levelNum = 0;
             playerXP = 0;
             scissor = 2;
+            wand = 2;
             magnet = 1;
             hammer = 1;
             PlayerPrefs.SetInt(ItemManager.ScissorAbilityPref, scissor);
+            PlayerPrefs.SetInt(ItemManager.WandAbilityPref, wand);
             PlayerPrefs.SetInt(ItemManager.MagnetAbilityPref, magnet);
             PlayerPrefs.SetInt(ItemManager.HammerAbilityPref, hammer);
             PlayerPrefs.SetInt(ItemManager.LevelIntPref, levelNum);
             PlayerPrefs.SetInt(ItemManager.PlayerXpPref, playerXP);
             PlayerPrefs.SetInt(ItemManager.TutorialPref, tutorialNum);
+            PlayerPrefs.SetInt(ItemManager.AbilityTutorialPref, abilityTuteNum);
             PlayerPrefs.SetInt(ItemManager.FirstplayPref, 10);
         }
 
         if (abilityManager)
         {
-            int[] abilitycounts = new int[3] { scissor, magnet, hammer };
-            abilityManager.SetUp(abilitycounts);
+            int[] abilitycounts = new int[4] { scissor, wand, magnet, hammer };
+            abilityManager.SetUp(abilitycounts, levelNum);
         }
 
         if (itemManager)
@@ -118,8 +127,9 @@ public class SpawnManager : MonoBehaviour
 
         totalScore = 0;
         SpawnTargetItem();
-        Invoke(nameof(CheckForAnyMatch), 1f);
-        Invoke(nameof(ShowTutorial), 1.5f);
+        Invoke(nameof(CheckForAnyMatch), 0.6f);
+        Invoke(nameof(ShowTutorial), 1f);
+        Invoke(nameof(AbilityTutorialShow), 1f);
         ResetActivityTimer();
     }
     private void Update()
@@ -137,24 +147,50 @@ public class SpawnManager : MonoBehaviour
                 ShowHint();
             }
         }
+
+        if(isAbilityTuteActive && Input.GetMouseButtonDown(0))
+        {
+            isAbilityTuteActive = false;
+            string[] data = new string[2];
+            uiManager.ActiveAbilityTute(isAbilityTuteActive, data, null);
+        }
     }
-    private int GetPercentageRandom(int max, int count)
+    private int GetPercentageRandom(int max, int count, int num)
     {
         int[] trueRand = new int[7] { 1, 1, 1, 2, 2, 2, 3 };
-        int maxRand = trueRand.Length;
-        if(max == 2)
+        int maxRand = 3;
+        if(max == 3)
         {
-            maxRand = 4;
+            if(count < 10)
+            {
+                maxRand = 4;
+            }
+            else
+                maxRand = 6;
+
         }
-        else if(max == 3)
+        else
         {
-            maxRand = 6;
+            if (max == 4 && count > 5)
+            {
+                maxRand = trueRand.Length;
+            }
         }
         int rand = UnityEngine.Random.Range(0, maxRand);
         int val = trueRand[rand];
-        if(val >= count)
+        if(val >= count && num < 0)
         {
             val = count;
+        }
+        else
+        {
+            if(max == 3 && num >= 0)
+            {
+                val = 2;
+            }else if(max == 4 && num >= 0)
+            {
+                val = 3;
+            }
         }
         return val;
     }
@@ -184,10 +220,11 @@ public class SpawnManager : MonoBehaviour
                         spitems.Add(thisitem);
                     }
                 }
+                int secndary = SecondaryCount();
                 int maxitter = spitems.Count;
                 int maxRand = required.Count;
-                int rand = GetPercentageRandom(maxRand, spitems.Count);
-                if (required.Count == 2)
+                int rand = GetPercentageRandom(maxRand, spitems.Count, secndary);
+                if (required.Count <= 3)
                 {
                     rand = 1;
                 }
@@ -200,6 +237,7 @@ public class SpawnManager : MonoBehaviour
                         sp.transform.localScale = Vector3.one * bubbleSize;
                         Vector2 pos = holder.anchoredPosition;
                         sp.SetUp(targetClass.targetData[i].category, pos, this, AbilityType.None);
+                        secndary--;
                         spawnedItems.Add(sp);
                         curIngre.Clear();
                         for (int k = 0; k < rand; k++)
@@ -225,12 +263,12 @@ public class SpawnManager : MonoBehaviour
                                 curIngre.Add(itetm.itemIngredient);
                                 sp.SetupChildItems(itetm);
                                 spitems.RemoveAt(ran);
+                                maxitter--;
                             }
-                            maxitter--;
                         }
-                        if (spitems.Count > 2 && required.Count > 2)
+                        if (spitems.Count > 3 && required.Count > 2)
                         {
-                            rand = GetPercentageRandom(maxRand, spitems.Count);
+                            rand = GetPercentageRandom(maxRand, spitems.Count, secndary);
                         }
                         else
                         {
@@ -258,6 +296,7 @@ public class SpawnManager : MonoBehaviour
                     sp.SetUp(ItemCategory.Abilities, pos, this, type);
 
                     Item thisitem = Instantiate(itemPrefab, holder);
+                    thisitem.transform.localScale = Vector3.one * bubbleSize;
                     Sprite icon = itemManager.AbilityIcon(type);
                     thisitem.UpdateAbilityData(type, icon);
                     spawnedAbilityItems.Add(sp);
@@ -294,6 +333,16 @@ public class SpawnManager : MonoBehaviour
         }
     }
 
+    private int SecondaryCount()
+    {
+        int num = -1;
+        for (int i = 0; i < targetClass.secondTargetData.Length; i++)
+        {
+            int count = targetClass.secondTargetData[i].targetCount;
+            num += count;
+        }
+        return num;
+    }
     private void Re_Position_InstaItems()
     {
         objectCount = spawnedAbilityItems.Count + spawnedItems.Count;
@@ -410,32 +459,44 @@ public class SpawnManager : MonoBehaviour
                     Item item = originItem.CurrentChildItem(i);
                     targetitem.SetupChildItems(item);
                 }
-                Destroy(originItem.gameObject);
                 spawnedItems.Remove(originItem);
+                Destroy(originItem.gameObject);
                 StartCoroutine(CheckForTargetMatch(targetitem));
             }
             else if(code == 1) // scissor ability
             {
                 int val = index / 2;
                 ScissorAbility(targetitem, index, val);
+                spawnedAbilityItems.Remove(originItem);
                 if (originItem != null)
                     Destroy(originItem.gameObject);
                 originItem = null;
-                spawnedAbilityItems.Remove(originItem);
                 itemManager.CurrentGameStatus = GameStatus.Running;
             }
             else if(code == 2)
             {
-                MagnetAbility(targetitem);
+                WandAbility(targetitem);
                 spawnedAbilityItems.Remove(originItem);
+                if (originItem != null)
+                    Destroy(originItem.gameObject);
+                originItem = null;
 
             }
             else if(code == 3)
             {
-                HammerAbility(targetitem);
+                MagnetAbility(targetitem);
+                spawnedAbilityItems.Remove(originItem);
                 if (originItem != null)
                     Destroy(originItem.gameObject);
+                originItem = null;
+
+            }
+            else if(code == 4)
+            {
+                HammerAbility(targetitem);
                 spawnedAbilityItems.Remove(originItem);
+                if (originItem != null)
+                    Destroy(originItem.gameObject);
                 originItem = null;
                 itemManager.CurrentGameStatus = GameStatus.Running;
             }
@@ -470,14 +531,17 @@ public class SpawnManager : MonoBehaviour
                         {
                             code = 1;
                         }
-                        else if (originItem.CurrentAbility == AbilityType.Magnet && targetitem.SecondaryCatagory == ItemCategory.None)
+                        else if (originItem.CurrentAbility == AbilityType.Wand && targetitem.SecondaryCatagory == ItemCategory.None)
                         {
                             code = 2;
+                        }else if (originItem.CurrentAbility == AbilityType.Magnet && targetitem.SecondaryCatagory == ItemCategory.None)
+                        {
+                            code = 3;
                         }
                         else if (originItem.CurrentAbility == AbilityType.Hammer &&
                             (targetitem.SecondaryCatagory == ItemCategory.Freeze || targetitem.SecondaryCatagory == ItemCategory.Locked || index >= 2))
                         {
-                            code = 3;
+                            code = 4;
                         }
                     }
                 }
@@ -569,11 +633,39 @@ public class SpawnManager : MonoBehaviour
             if(sp)
                 sp.SetupChildItems(item);
             targetitem.RemoveChildItems(index);
-            if(isMagnet && targetitem.SecondaryCatagory != ItemCategory.None)
+        }
+    }
+    private void WandAbility(SpawnedItem target)
+    {
+        List<Ingredients> targetingedient = target.CurrentIngredients();
+        int matchcount = 0;
+        int targetindex = 0;
+        int requrecount = 10;
+        for (int i = 0; i < targetClass.targetData.Length; i++)
+        {
+            List<Ingredients> required = itemManager.TargetClassingredients(targetClass.targetData[i].product);
+            int match = GetMatchCount(required, targetingedient);
+            if (match > matchcount || (required.Count < requrecount && match > required.Count / 2))
             {
-                targetitem.MatchDamage(1);
+                matchcount = match;
+                requrecount = required.Count;
+                targetindex = i;
             }
         }
+        List<Ingredients> originList = itemManager.TargetClassingredients(targetClass.targetData[targetindex].product);
+        if (targetingedient.Count > 1)
+        {
+            for (int i = targetingedient.Count; i > 0; i--)
+            {
+                int index = originList.IndexOf(targetingedient[i - 1]);
+
+                if (index == -1 || targetingedient.IndexOf(targetingedient[i - 1]) != i - 1)
+                {
+                    ScissorAbility(target, i, 1);
+                }
+            }
+        }
+        StartCoroutine(CheckForTargetMatch(target));
     }
 
     private void MagnetAbility(SpawnedItem target)
@@ -642,11 +734,6 @@ public class SpawnManager : MonoBehaviour
             }
         }
         StartCoroutine(CheckForTargetMatch(target));
-
-
-        if (originItem != null)
-                Destroy(originItem.gameObject);
-        originItem = null;
     }
     int GetMatchCount(List<Ingredients> originList, List<Ingredients> targetList)
     {
@@ -821,6 +908,25 @@ public class SpawnManager : MonoBehaviour
             }
         }
     }
+    private void AbilityTutorialShow()
+    {
+        if (tutorialNum >= 3)
+        {
+            int num = abilityManager.CheckForTute();
+            if (num >= 0 && num < 4)
+            {
+                isAbilityTuteActive = true;
+                string[] data = abilityManager.AbilityDetails(num);
+                AbilityType type = (AbilityType)(num + 1);
+                Sprite icon = itemManager.AbilityIcon(type);
+                uiManager.ActiveAbilityTute(isAbilityTuteActive, data, icon);
+
+
+                abilityTuteNum = num;
+                PlayerPrefs.SetInt(ItemManager.AbilityTutorialPref, abilityTuteNum);
+            }
+        }
+    }
     private void DisableTutorial()
     {
         TutorialManager.Instance.DisableTutoriaal();
@@ -932,9 +1038,13 @@ public class SpawnManager : MonoBehaviour
         }
         else if (code == 1)
         {
+            WandAbility(targetitem);
+        } 
+        else if (code == 2)
+        {
             MagnetAbility(targetitem);
         }
-        else if (code == 2)
+        else if (code == 3)
         {
             HammerAbility(targetitem);
         }

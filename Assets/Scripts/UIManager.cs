@@ -27,6 +27,10 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TargetEffect xpEffectPrefab;
 
     [SerializeField] private TweenPanel abilityholder;
+    [SerializeField] private Image abilityTuteholder;
+    [SerializeField] private Image abilityIcon;
+    [SerializeField] private Text abilityName;
+    [SerializeField] private Text abilityDetails;
 
 
     [SerializeField] private TweenPanel gameoverholder;
@@ -52,6 +56,9 @@ public class UIManager : MonoBehaviour
         gameOverStatus = -1;
         gameOverButton = overbutton.GetComponent<Button>();
         gameOverButton.onClick.AddListener(GameOverButton);
+        abilityTuteholder.gameObject.SetActive(false);
+        abilityIcon.gameObject.SetActive(false);
+        abilityTuteholder.DOFade(0, 0);
         PanelAnim(gamePanelholder, true, 0);
         PanelAnim(abilityholder, true, 0);
         PanelAnim(gameoverholder, true, 0);
@@ -129,6 +136,18 @@ public class UIManager : MonoBehaviour
             panel.panelTrans.DOAnchorPosY(pos, time);
 
         }
+    }
+    public void ActiveAbilityTute(bool status, string[] details, Sprite icon)
+    {
+        if(icon != null)
+            abilityIcon.sprite = icon;
+        abilityName.text = details[0];
+        abilityDetails.text = details[1];
+        abilityTuteholder.gameObject.SetActive(status);
+        abilityTuteholder.DOFade(0.9f, 0.3f).OnComplete(() =>
+        {
+            abilityIcon.gameObject.SetActive(status);
+        });
     }
 
     public void GameOver(int gamestatus, int score)

@@ -7,6 +7,7 @@ public enum AbilityType
 {
     None,
     Scissor,
+    Wand,
     Magnet,
     Hammer
 }
@@ -96,9 +97,11 @@ public class ItemManager : MonoBehaviour
     public static readonly string FirstplayPref = "FirstplayPref";
     public static readonly string LevelIntPref = "LevelIntPref";
     public static readonly string TutorialPref = "TutorialPref";
+    public static readonly string AbilityTutorialPref = "AbilityTutorialPref";
 
     public static readonly string PlayerXpPref = "PlayerXpPref";
     public static readonly string ScissorAbilityPref = "ScissorAbilityPref";
+    public static readonly string WandAbilityPref = "WandAbilityPref";
     public static readonly string MagnetAbilityPref = "MagnetAbilityPref";
     public static readonly string HammerAbilityPref = "HammerAbilityPref";
 

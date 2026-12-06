@@ -209,10 +209,14 @@ public class SpawnedItem : MonoBehaviour
                 {
                     spawnManager.UsedAbility(1, this, count);
                 }
-                else if (spawnManager.abilityManager.AbilityCode == 2 &&
-                    (SecondaryCatagory == ItemCategory.Freeze || SecondaryCatagory == ItemCategory.Locked))
+                else if (spawnManager.abilityManager.AbilityCode == 2 && SecondaryCatagory == ItemCategory.None)
                 {
                     spawnManager.UsedAbility(2, this, count);
+                }
+                else if (spawnManager.abilityManager.AbilityCode == 3 &&
+                    (SecondaryCatagory == ItemCategory.Freeze || SecondaryCatagory == ItemCategory.Locked))
+                {
+                    spawnManager.UsedAbility(3, this, count);
                 }
                 else
                 {

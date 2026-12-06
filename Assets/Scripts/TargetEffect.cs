@@ -38,11 +38,11 @@ public class TargetEffect : MonoBehaviour
                 rect.position = position;
             },
             1f,
-            0.9f
+            0.7f
         ).SetEase(Ease.InOutQuad).OnComplete(() =>
         {
             particleEffects[0].SetActive(true);
-            effectIcon.DOFade(0, 0.3f).SetDelay(0.6f);
+            effectIcon.DOFade(0, 0.3f).SetDelay(0.3f);
             Destroy(gameObject, 1f);
 
         });
